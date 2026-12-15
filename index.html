@@ -6,7 +6,7 @@
 <meta property="og:title" content="Armazém Bertolotti"><meta property="og:description" content="Sabores que contam histórias."><meta property="og:image" content="fotos/hero.webp">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Armazém Bertolotti","servesCuisine":"Mineira","telephone":"+55-35-3435-4813","email":"contato@armazembertolotti.com.br","address":{"@type":"PostalAddress","streetAddress":"Estrada Municipal Vereador Tica Bertolotti, 1811, Rodeio","addressLocality":"Extrema","addressRegion":"MG","postalCode":"37640-000","addressCountry":"BR"},"openingHours":["Tu-Fr 11:30-16:00","Sa-Su 11:30-17:00"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500&family=Figtree:wght@400;600&family=Caveat&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
 <style>
 :root {
   color-scheme: light;
@@ -130,7 +130,11 @@ p + p { margin-top: 1.25rem; }
 section { scroll-margin-top: 6rem; padding: clamp(4.5rem, 9vw, 8rem) clamp(1.25rem, 5vw, 5rem); }
 .split { display: grid; width: min(100%, var(--page-width)); grid-template-columns: minmax(0, 1.08fr) minmax(0, .92fr); align-items: center; gap: clamp(2rem, 6vw, 6rem); margin-inline: auto; }
 .story-copy { max-width: 42rem; }
-.story-copy .note { margin-top: 1.5rem; color: var(--earth); font: 1.6rem/1.25 Caveat, cursive; }
+.story-narrative { width: min(100%, 68rem); margin: clamp(3rem, 6vw, 5rem) auto 0; }
+.story-narrative h3 { margin: 2.5rem 0 .75rem; color: var(--forest); font-size: clamp(1.65rem, 3vw, 2.25rem); }
+.story-narrative h3:first-child { margin-top: 0; }
+.story-narrative blockquote { max-width: 56rem; margin: clamp(2rem, 4vw, 3rem) 0; padding: 1rem 1.5rem; border-left: 3px solid var(--earth); color: var(--forest); font-size: clamp(1.25rem, 2.2vw, 1.65rem); line-height: 1.45; }
+.story-narrative blockquote p + p { margin-top: .85rem; }
 .story-image { position: relative; overflow: hidden; aspect-ratio: 4 / 5; border-radius: 1.25rem; background: var(--sand); }
 .story-image img, .dish-image img, .gallery-image img { position: absolute; width: 100%; height: 100%; object-fit: cover; inset: 0; }
 .food { background: var(--forest); color: var(--paper); }
@@ -217,7 +221,7 @@ textarea { min-height: 8rem; resize: vertical; }
     <span></span><span></span>
   </button>
   <div class="nav-links" id="primary-links">
-    <a href="#historia">História</a><a href="#sabores">Sabores</a><a href="#ambiente">Ambiente</a>
+    <a href="#historia">Nossa história</a><a href="#sabores">Sabores</a><a href="cardapio-digital/">Cardápio digital</a><a href="#ambiente">Ambiente</a>
     <a class="btn" href="#reservar">Reservar</a>
   </div>
 </nav>
@@ -232,12 +236,36 @@ textarea { min-height: 8rem; resize: vertical; }
 <section id="historia" class="story-section">
   <div class="split">
     <div class="story-copy" data-reveal>
-      <h2>Da venda da família à mesa mineira</h2>
-      <p>A família Bertolotti veio da Itália e, em Extrema, abriu uma venda que atendia moradores, colonos e viajantes. A casa atravessou gerações e hoje serve comida mineira com receitas de família.</p>
-      <p>O torresmo foi eleito o melhor de Minas Gerais. O pudim da casa foi premiado na França, em 2014, entre os 20 melhores do mundo. O Armazém também foi indicado pelo Guia 4 Rodas entre os “Melhores do Brasil”.</p>
-      <p class="note">Cada prato é um pedacinho da nossa história.</p>
+      <h2>Nossa história</h2>
+      <p>Nossa Venda (o Armazém) tem 136 anos, e pertence à família desde que chegaram da Itália em 1889. Somos a 5ª geração da família no Armazém, que tem muita história pra contar.</p>
     </div>
     <figure class="story-image" data-reveal><img loading="lazy" decoding="async" src="fotos/historia.webp" alt="Placa do Armazém Bertolotti junto ao pátio da fonte"></figure>
+  </div>
+  <div class="story-narrative" data-reveal>
+    <h3>Da fazenda ao Bairro do Rodeio</h3>
+    <p>A Venda foi criada para atender apenas os moradores da fazenda (hoje bairro do Rodeio) e da redondeza. Quando nossa Bisavó GUISEPPINA FANTI BERTOLOTTI foi a óbito nosso Tataravô Angelo Bertolotti "largou os herdeiros p'rá lá" como a minha mãe costumava dizer, voltou para a Itália, casou-se de novo, foi então que nossa Bisa Avó Servilha Bertolotti tomou a frente dos negócios da família e para não perder o pouco que lhes restou (A Venda) após a venda de quase tudo pelo tataravô, ficou.</p>
+    <p>A Venda passou a ser explorada pelo meu Avó Tica Bertolotti que casou-se com nossa Avó Aida Bertolotti.</p>
+    <p>Juntos tiveram 7 filhos: Benedita, Cibila, Venina, Ferrante, Adelso, minha mãe (que também se chamava Servilha) e Marcelo.</p>
+
+    <h3>A família manteve a Venda</h3>
+    <p>Nosso Avô Tica faleceu, nosso tio Ferrante passou a cuidar da Venda, depois (ao desistir deste ramo) a minha mãe assumiu no ano 2000, nosso pai era caminhoneiro e deixou a estrada para ser comerciante, a mãe e o nosso irmão Eduardo foram trabalhar na Venda.</p>
+
+    <h3>Um período de perdas e superação</h3>
+    <p>Nosso Avô era muito importante para todos os filhos e netos, mas em setembro de 2005 minha mãe perdeu o pai e a mãe; nossa Bisavó Servilha em um acidente de carro (com 91 anos). No final de dezembro de 2005 também perdemos a nossa Avó Aida (câncer).</p>
+    <p>A mãe teve uma recaída na depressão que ela conviveu por mais de 30 anos, quase desistimos, quase fechamos a Venda, mas com a ajuda de Nossa Senhora da Conceição Aparecida e de Santa Rita de Cássia superamos.</p>
+
+    <h3>O Torresmo "Lá dos Bertolotti"</h3>
+    <p>Em meados de 2007 fomos convidados para participar de um Festival de Comida de Buteco aqui no Sul de Minas que dava prêmios aos 3 primeiros colocados, pensando em ter ao menos um destaque fomos, no 1° dia de atendimento ao público já havia esgotado nosso estoque de Torresmo pra 3 dias, mas sem problemas, fomos buscar mais, nos 3 dias o Torresmo "Lá dos Bertolotti" era o prato campeão de vendas e "boca a boca", realmente ganhamos o Festival. Depois fomos pra outros festivais, a Venda cresceu, tivemos que ampliar.</p>
+
+    <h3>Receitas em homenagem à nossa mãe</h3>
+    <p>Depois do Torresmo veio a Costelinha de porco, depois o Pudim que era uma receita da nossa mãe. A nossa mãe era tão importante para nós e para o Armazém. Foi na sua homenagem que o nosso Chef Edu prepara os pratos.</p>
+    <p>No ano de 2023 nosso Pudim foi eleito um dos Melhores Pudins do Mundo. Quando inscrevemos o Pudim na Premiação, era necessário contar "a criação" do nosso Pudim, foi esse texto que nos classificou, pois ele foi escrito com muito amor e saudade.</p>
+    <blockquote>
+      <p>"Como dizemos, o Armazém não é simplesmente um Restaurante, é nossa História, nossa família, o nosso passado, o presente e o nosso futuro. Servimos e fazemos por amor e com nossa família."</p>
+    </blockquote>
+    <blockquote>
+      <p>Amor: tanto que aqui não fidelizamos clientes, conquistamos amigos e os recebemos em NOSSA CASA.</p>
+    </blockquote>
   </div>
 </section>
 <section id="sabores" class="food">
