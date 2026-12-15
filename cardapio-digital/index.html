@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore o cardápio digital do Armazém Bertolotti: pratos mineiros, porções, vinhos, bebidas e sobremesas.">
+  <meta name="theme-color" content="#173d2b">
+  <title>Cardápio digital | Armazém Bertolotti</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="cardapio.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="cardapio.js" defer></script>
+  <script src="../animacoes.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o cardápio</a>
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Navegação principal">
+      <a class="brand" href="../index.html" aria-label="Armazém Bertolotti, início">
+        <img src="../fotos/logo.webp" alt="" width="660" height="220">
+      </a>
+      <div class="nav-actions">
+        <a class="text-link" href="../index.html">Voltar ao site</a>
+        <a class="button button-primary" href="../index.html#reservar">Reservar uma mesa</a>
+      </div>
+    </nav>
+    <div class="menu-hero">
+      <img class="menu-hero-image" src="../fotos/hero.webp" alt="" width="1360" height="1020" fetchpriority="high">
+      <div class="menu-hero-content" data-reveal>
+        <p class="eyebrow">Armazém Bertolotti · Extrema, MG</p>
+        <h1>Cardápio digital</h1>
+        <p>Receitas de família, sabores mineiros e bons motivos para ficar à mesa.</p>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo" class="menu-main">
+    <div class="menu-intro" data-reveal>
+      <div>
+        <p class="eyebrow eyebrow-dark">Feito para compartilhar</p>
+        <h2>Escolha seu próximo sabor</h2>
+      </div>
+      <p class="menu-note">Os pedidos e a disponibilidade são confirmados pela equipe do Armazém.</p>
+    </div>
+
+    <section class="menu-controls" aria-label="Buscar e filtrar o cardápio" data-reveal>
+      <label class="search-label" for="busca">Buscar no cardápio</label>
+      <input id="busca" class="search-input" type="search" placeholder="Ex.: torresmo, pudim, vinho" autocomplete="off">
+      <p class="filter-label">Categorias</p>
+      <div id="filtros" class="category-filters" role="group" aria-label="Filtrar por categoria"></div>
+      <p id="contagem" class="result-count" role="status" aria-live="polite"></p>
+    </section>
+
+    <p id="erro" class="load-error" role="alert" hidden></p>
+    <div id="produtos" class="menu-categories" aria-busy="true"></div>
+    <p id="sem-resultados" class="empty-state" hidden>Nenhum item encontrado. Tente outra busca ou categoria.</p>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand brand-footer" href="../index.html" aria-label="Voltar ao site do Armazém Bertolotti">
+      <img src="../fotos/logo.webp" alt="" width="660" height="220" loading="lazy">
+    </a>
+    <p>Terça a sexta, 11h30 às 16h · Sábado e domingo, 11h30 às 17h</p>
+    <a class="button button-light" href="../index.html#reservar">Fale com o Armazém</a>
+  </footer>
+</body>
+</html>

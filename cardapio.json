@@ -1,0 +1,707 @@
+{
+    "categories":  [
+                       {
+                           "id":  "1ec00703-acdd-4bfd-bd28-3aabff0254b8",
+                           "name":  "VINHOS",
+                           "description":  ""
+                       },
+                       {
+                           "id":  "dfd799e0-c56b-40df-bd09-38d9bb6f3ee0",
+                           "name":  "Porções",
+                           "description":  ""
+                       },
+                       {
+                           "id":  "8b0d26f7-866d-424a-8009-78a88bf39250",
+                           "name":  "Pratos para Compartilhar",
+                           "description":  ""
+                       },
+                       {
+                           "id":  "c27130ff-aa77-46b5-bceb-3c8094cab2e0",
+                           "name":  "Pratos Individuais",
+                           "description":  ""
+                       },
+                       {
+                           "id":  "24177900-f6b0-4d02-8f9a-1f143db2e2c1",
+                           "name":  "Drinks",
+                           "description":  ""
+                       },
+                       {
+                           "id":  "f967f7ad-27ca-4234-8da2-52d3712811fb",
+                           "name":  "Refrigerantes",
+                           "description":  ""
+                       },
+                       {
+                           "id":  "f30007f5-eeb3-4b74-8df0-24839ae3cd88",
+                           "name":  "Cervejas",
+                           "description":  ""
+                       },
+                       {
+                           "id":  "3f4149db-db4c-4985-a1c6-ce01ca2cc5ec",
+                           "name":  "Sucos",
+                           "description":  ""
+                       },
+                       {
+                           "id":  "4013c217-fafb-4cbc-a6c3-7dd9534468ac",
+                           "name":  "Sobremesas",
+                           "description":  ""
+                       }
+                   ],
+    "products":  [
+                     {
+                         "id":  "972a588a-7c6b-42ff-991a-601ef1710fc5",
+                         "category":  "VINHOS",
+                         "name":  "EL LIBERTADOR CABERNET SAUVIGNON",
+                         "description":  "O El Libertador Cabernet Sauvignon é um vinho tinto chileno jovem, leve e equilibrado, produzido no Vale Central pela Viña Santa Irene. Destaca-se por ser uma opção seca, versátil e de fácil consumo, com aromas de frutas vermelhas maduras, como cassis e cereja preta, e taninos macios",
+                         "price":  125.00,
+                         "image":  "../fotos/cardapio/972a588a-7c6b-42ff-991a-601ef1710fc5.webp"
+                     },
+                     {
+                         "id":  "96952d3a-2e68-498d-89ca-25d6d08afbc7",
+                         "category":  "VINHOS",
+                         "name":  "SECRET ANGEL",
+                         "description":  "Secret Angel Cabernet Sauvignon Reserva: Cor profunda, aromas de frutos maduros, cedro e baunilha (6 a 12 meses em barrica). Paladar estruturado com taninos macios.",
+                         "price":  240.00,
+                         "image":  "../fotos/cardapio/96952d3a-2e68-498d-89ca-25d6d08afbc7.webp"
+                     },
+                     {
+                         "id":  "47b90470-80d4-4904-b5d0-efe309402946",
+                         "category":  "VINHOS",
+                         "name":  "VINHO RUTINI",
+                         "description":  "O vinho Rutini é um renomado rótulo produzido pela Rutini Wines, uma das vinícolas mais tradicionais e respeitadas da Argentina, fundada em 1885 em Mendoza.",
+                         "price":  240.00,
+                         "image":  "../fotos/cardapio/47b90470-80d4-4904-b5d0-efe309402946.webp"
+                     },
+                     {
+                         "id":  "d8ac4f69-fc06-40d8-a5f5-b1bcafdcf948",
+                         "category":  "VINHOS",
+                         "name":  "PORTA DO CASAL",
+                         "description":  "",
+                         "price":  125.00,
+                         "image":  "../fotos/cardapio/d8ac4f69-fc06-40d8-a5f5-b1bcafdcf948.webp"
+                     },
+                     {
+                         "id":  "e5554262-3338-45e3-8caf-c76ca5a0d1ee",
+                         "category":  "VINHOS",
+                         "name":  "VIEIRA CAMPOS",
+                         "description":  "O Vinho Vieira Campos Tinto é um tinto português alentejano conhecido pelo seu perfil aromático de frutas vermelhas maduras (cereja, amora), sabor frutado, taninos suaves e boa estrutura. Com cor rubi intensa, é descrito como um vinho leve, fácil de beber E fresco",
+                         "price":  125.00,
+                         "image":  "../fotos/cardapio/e5554262-3338-45e3-8caf-c76ca5a0d1ee.webp"
+                     },
+                     {
+                         "id":  "81e9f268-7314-4027-a2a5-98783467fab5",
+                         "category":  "VINHOS",
+                         "name":  "VINHO SANTODENO",
+                         "description":  "O vinho Tenuta Santodeno Negroamaro Puglia IGT é um tinto italiano intenso e estruturado, com corpo médio a encorpado, caracterizado por notas marcantes de frutas vermelhas maduras, ameixa e toques balsâmicos. Produzido com a técnica appassimento (passas), oferece taninos macios",
+                         "price":  160.00,
+                         "image":  "../fotos/cardapio/81e9f268-7314-4027-a2a5-98783467fab5.webp"
+                     },
+                     {
+                         "id":  "f338da87-aec7-49f7-8603-a03e14326aee",
+                         "category":  "VINHOS",
+                         "name":  "RESERVA FAMILIAR TANNAT 2023",
+                         "description":  "O Montes Toscanini Reserva Familiar Tannat 2023 é um vinho tinto uruguaio intenso e estruturado, originário de Canelones. Produzido com 100% da uva Tannat, apresenta cor rubi, aromas de frutas vermelhas/negras maduras (cereja, amora, ameixa) e toques de especiarias e tostado devido a 6 meses de amadurecimento em barricas de carvalho",
+                         "price":  160.00,
+                         "image":  "../fotos/cardapio/f338da87-aec7-49f7-8603-a03e14326aee.webp"
+                     },
+                     {
+                         "id":  "4a05961d-3dfe-4b83-b945-7cb828c42f17",
+                         "category":  "Porções",
+                         "name":  "BOLINHO LINGUIÇA",
+                         "description":  "Bolinho de linguiça artesanal da casa, preparado com massa de linguiça temperada, recheado com queijo acompanhados de batatas rústicas (10 unidades).",
+                         "price":  69.90,
+                         "image":  "../fotos/cardapio/4a05961d-3dfe-4b83-b945-7cb828c42f17.webp"
+                     },
+                     {
+                         "id":  "27bacb63-ca15-4977-b929-b9f6f24084a7",
+                         "category":  "Porções",
+                         "name":  "PORÇÃO DE TORRESMO COM BATATA",
+                         "description":  "A combinação perfeita do melhor torresmo de Minas Gerais com aquela batatinha rústica, crocante por fora e macia por dentro do jeito todo mundo ama! Uma combinação sem erros.",
+                         "price":  79.90,
+                         "image":  "../fotos/cardapio/27bacb63-ca15-4977-b929-b9f6f24084a7.webp"
+                     },
+                     {
+                         "id":  "66d46392-548a-4593-a7bc-9e2f312836f5",
+                         "category":  "Porções",
+                         "name":  "PORÇÃO DE TORRESMO COM BOLINHO DE ABOBRINHA",
+                         "description":  "Nosso querido torresmo Bertolotti, eleito 7 vezes o melhor de Minas Gerais, acompanhado de bolinhos de abobrinha ralada, preparados com queijo, dourados por fora e macios por dentro.",
+                         "price":  79.90,
+                         "image":  "../fotos/cardapio/66d46392-548a-4593-a7bc-9e2f312836f5.webp"
+                     },
+                     {
+                         "id":  "2048aa61-8b15-4b78-ad94-a549fc3ed1d9",
+                         "category":  "Porções",
+                         "name":  "PORÇÃO DE PASTELZINHO MINEIRO",
+                         "description":  "Pastéis em tamanho pequeno, sequinhos e crocantes, recheados com aquele sabor caseiro que lembra a cozinha mineira. Uma porção perfeita para compartilhar e acompanhar uma boa conversa.",
+                         "price":  46.90,
+                         "image":  "../fotos/cardapio/2048aa61-8b15-4b78-ad94-a549fc3ed1d9.webp"
+                     },
+                     {
+                         "id":  "5ae67dc2-0a63-4b87-99e4-cdec94d58871",
+                         "category":  "Porções",
+                         "name":  "PORÇÃO DE BOLINHO DE ABOBRINHA",
+                         "description":  "Bolinhos preparados com abobrinha ralada e queijo, levemente temperados e fritos até ficarem dourados por fora e macios por dentro.",
+                         "price":  39.90,
+                         "image":  "../fotos/cardapio/5ae67dc2-0a63-4b87-99e4-cdec94d58871.webp"
+                     },
+                     {
+                         "id":  "d827c5fd-949c-4615-96d8-b84607ae623a",
+                         "category":  "Porções",
+                         "name":  "PORÇÃO DE BATATA RÚSTICA",
+                         "description":  "Batatas cortadas em pedaços rústicos, fritas até ficarem douradas, com interior macio.",
+                         "price":  35.00,
+                         "image":  "../fotos/cardapio/d827c5fd-949c-4615-96d8-b84607ae623a.webp"
+                     },
+                     {
+                         "id":  "1e30b25d-405f-4a27-a8ba-e2f407f8a92e",
+                         "category":  "Porções",
+                         "name":  "COXA CREME (UNIDADE)",
+                         "description":  "Frango caipira desfiado, envolvido em um purê de batatas cremoso com queijo Minas, empanada e dourada na medida certa.",
+                         "price":  30.00,
+                         "image":  "../fotos/cardapio/1e30b25d-405f-4a27-a8ba-e2f407f8a92e.webp"
+                     },
+                     {
+                         "id":  "0ad48612-0d83-4f9a-b28d-108132a32925",
+                         "category":  "Porções",
+                         "name":  "PORÇÃO DE BANANA FRITA",
+                         "description":  "Banana empanada na farinha panko, frita até ficar dourada e crocante por fora, mantendo o interior macio e adocicado, criando o contraste perfeito entre crocância e sabor.",
+                         "price":  35.00,
+                         "image":  "../fotos/cardapio/0ad48612-0d83-4f9a-b28d-108132a32925.webp"
+                     },
+                     {
+                         "id":  "ce92a7ee-17d0-40fa-85d6-f47f9c43af1d",
+                         "category":  "Porções",
+                         "name":  "PASTEL DE QUEIJO (SOMENTE QUEIJO)",
+                         "description":  "Pastelzinho preparado com massa fina e crocante, recheado com queijo minas, frito até ficar dourado, com recheio derretido e sabor marcante a cada mordida.",
+                         "price":  46.90,
+                         "image":  "../fotos/cardapio/ce92a7ee-17d0-40fa-85d6-f47f9c43af1d.webp"
+                     },
+                     {
+                         "id":  "2bfef2b0-cd93-47bf-adc5-807be6926cbb",
+                         "category":  "Porções",
+                         "name":  "PASTEL DE CARNE (SOMENTE CARNE)",
+                         "description":  "Pastel preparado com massa fina e crocante, recheado com carne desfiada bem temperada, suculenta e cheia de sabor.",
+                         "price":  46.90,
+                         "image":  "../fotos/cardapio/2bfef2b0-cd93-47bf-adc5-807be6926cbb.webp"
+                     },
+                     {
+                         "id":  "2bea6214-c17e-4c1a-a651-38e66dc8c988",
+                         "category":  "Pratos para Compartilhar",
+                         "name":  "PARMEGIANA DE CARNE PARA 2 PESSOA",
+                         "description":  "Parmegiana de contra filé acompanhada de arroz, feijao e batatas chip\u0027s.",
+                         "price":  179.00,
+                         "image":  "../fotos/cardapio/2bea6214-c17e-4c1a-a651-38e66dc8c988.webp"
+                     },
+                     {
+                         "id":  "659a96e6-4b94-49e9-83fa-b1522bfc1f1f",
+                         "category":  "Pratos para Compartilhar",
+                         "name":  "TRANÇADO DE LOMBO",
+                         "description":  "O trançado de lombo Bertolotti é um prato clássico que envolve carne de porco assada acompanhada de batatas rústicas, torresmo bertolotti, bolinho de linguiça, bolinho de abobrinha e couve.",
+                         "price":  230.00,
+                         "image":  "../fotos/cardapio/659a96e6-4b94-49e9-83fa-b1522bfc1f1f.webp"
+                     },
+                     {
+                         "id":  "242aa910-6c30-446d-ad59-7d47c3b67724",
+                         "category":  "Pratos para Compartilhar",
+                         "name":  "TOUR MINEIRO",
+                         "description":  "Lombo de porco frito acompanhados de ovos caipira, linguiça artesanal, couve refogada, polenta frita, batata rústica, arroz, tutu de feijão e farofa caipira. (serve de 3 à 4 pessoas)",
+                         "price":  230.00,
+                         "image":  "../fotos/cardapio/242aa910-6c30-446d-ad59-7d47c3b67724.webp"
+                     },
+                     {
+                         "id":  "4f737c8a-e86d-454b-b62c-fd2315102c57",
+                         "category":  "Pratos para Compartilhar",
+                         "name":  "CHAPA DE CONTRA-FILÉ",
+                         "description":  "Chapa de contra filé, acompanhada de arroz, feijão, farofa da casa, batata chips frita e uma travessa de batata gratinada. (Serve 3 pessoas)",
+                         "price":  245.00,
+                         "image":  "../fotos/cardapio/4f737c8a-e86d-454b-b62c-fd2315102c57.webp"
+                     },
+                     {
+                         "id":  "6ef1364b-037c-44ab-8376-2b3406d65ff4",
+                         "category":  "Pratos para Compartilhar",
+                         "name":  "TROPEIRO DO JEITINHO DIFERENTE",
+                         "description":  "Feijão tropeiro cremoso, acompanhado de ovos estalados, arroz, costelinha de porco mantida na banha e depois frita acompanhada de banana empanada. (Serve 2 pessoas)",
+                         "price":  150.00,
+                         "image":  "../fotos/cardapio/6ef1364b-037c-44ab-8376-2b3406d65ff4.webp"
+                     },
+                     {
+                         "id":  "ead86b40-6b88-4420-9e05-4c17d31e072a",
+                         "category":  "Pratos para Compartilhar",
+                         "name":  "Feijoada para Compartilhar (2 Pessoas)",
+                         "description":  "Nossa Feijoada acompanhada de arroz, farofa, torresminho, couve, e fatias de laranja.",
+                         "price":  150.00,
+                         "image":  "../fotos/cardapio/ead86b40-6b88-4420-9e05-4c17d31e072a.webp"
+                     },
+                     {
+                         "id":  "313c2b49-ede7-4dfb-a4fb-3c73cce5177b",
+                         "category":  "Pratos para Compartilhar",
+                         "name":  "Chapa de Costelinha Jeitinho Mineiro",
+                         "description":  "chapa de costelinha de porco frita, companhada de linguiça Artesarnal, couve refogada, polenta frita, banana frita, arroz, tutu de feijão e farofa caipira ( serve 3 pessoas)",
+                         "price":  230.00,
+                         "image":  "../fotos/cardapio/313c2b49-ede7-4dfb-a4fb-3c73cce5177b.webp"
+                     },
+                     {
+                         "id":  "87773c85-d0ab-4e4b-9f4e-fea92b868bb1",
+                         "category":  "Pratos Individuais",
+                         "name":  "Risoto de fungui com contra filé",
+                         "description":  "Risoto de fungui com contra filé.",
+                         "price":  79.90,
+                         "image":  "../fotos/cardapio/87773c85-d0ab-4e4b-9f4e-fea92b868bb1.webp"
+                     },
+                     {
+                         "id":  "bfc55f56-b5b3-4c06-8001-d2e253c2fb9b",
+                         "category":  "Pratos Individuais",
+                         "name":  "RISOTO SICILIANO COM SALMÃO",
+                         "description":  "Risoto cremoso de limão-siciliano, acompanhado de salmão grelhado e alcaparras.",
+                         "price":  79.90,
+                         "image":  "../fotos/cardapio/bfc55f56-b5b3-4c06-8001-d2e253c2fb9b.webp"
+                     },
+                     {
+                         "id":  "9dd74434-66aa-414b-b4f3-e753db8753fc",
+                         "category":  "Pratos Individuais",
+                         "name":  "GALINHADA",
+                         "description":  "Galinhada á moda antiga - O arroz é preparado com a galinha caipira em panela de ferro até seu completo cozimento, este prato usa toucinho de porco e linguiça para finalizar.",
+                         "price":  62.00,
+                         "image":  "../fotos/cardapio/9dd74434-66aa-414b-b4f3-e753db8753fc.webp"
+                     },
+                     {
+                         "id":  "d27fc0e9-a7b9-41d0-bfba-71fd11d1532b",
+                         "category":  "Pratos Individuais",
+                         "name":  "COXA CREME COM MACARRÃO",
+                         "description":  "Macarrão preparado ao molho sugo com um toque de queijo parmesão, servido com uma deliciosa coxa creme Bertolotti.",
+                         "price":  58.90,
+                         "image":  "../fotos/cardapio/d27fc0e9-a7b9-41d0-bfba-71fd11d1532b.webp"
+                     },
+                     {
+                         "id":  "185f04bb-2b2a-4169-a4db-cee2260168ac",
+                         "category":  "Pratos Individuais",
+                         "name":  "CONTRA- FILÉ INDIVIDUAL",
+                         "description":  "Contra filé ao ponto, acompanhado de arroz, feijão, vinagrete e farofa.",
+                         "price":  69.90,
+                         "image":  "../fotos/cardapio/185f04bb-2b2a-4169-a4db-cee2260168ac.webp"
+                     },
+                     {
+                         "id":  "06b7a81e-7c17-465f-bd3f-ede12329647a",
+                         "category":  "Pratos Individuais",
+                         "name":  "COXA CREME COM TUTU",
+                         "description":  "Nossa deliciosa coxa creme acompanhada de arroz, tutu de feijão, couve e bolinho de abobrinha.",
+                         "price":  62.00,
+                         "image":  "../fotos/cardapio/06b7a81e-7c17-465f-bd3f-ede12329647a.webp"
+                     },
+                     {
+                         "id":  "3a1dcd60-8ac7-4625-8688-b32854abb984",
+                         "category":  "Pratos Individuais",
+                         "name":  "Feijoada Individual",
+                         "description":  "Nossa Feijoada acompanhada de arroz, farofa, torresminho, couve, e fatias de laranja.",
+                         "price":  58.90,
+                         "image":  "../fotos/cardapio/3a1dcd60-8ac7-4625-8688-b32854abb984.webp"
+                     },
+                     {
+                         "id":  "6aa2d783-9000-4b95-acd9-176daa944b81",
+                         "category":  "Pratos Individuais",
+                         "name":  "Frango à Milanesa com Macarrão",
+                         "description":  "Macarrão preparado ao molho sugo acompanhado de file de frango á milanesa.",
+                         "price":  58.90,
+                         "image":  "../fotos/cardapio/6aa2d783-9000-4b95-acd9-176daa944b81.webp"
+                     },
+                     {
+                         "id":  "37a10dd8-a3bb-4f9d-a589-61e8e6d919a2",
+                         "category":  "Pratos Individuais",
+                         "name":  "Bife de Lombo Grelhado",
+                         "description":  "Lombo de porco frito acompanhados de couve refogada, banana frita,  arroz e viradinho de feijão.",
+                         "price":  58.90,
+                         "image":  "../fotos/cardapio/37a10dd8-a3bb-4f9d-a589-61e8e6d919a2.webp"
+                     },
+                     {
+                         "id":  "2cf1e9f1-8198-4d8d-a801-a6e8124498f9",
+                         "category":  "Pratos Individuais",
+                         "name":  "Omelete",
+                         "description":  "Omelete com ovo caipira e queijo minas, arroz, tutu de feijão ( nosso tutu segue uma receita que não leva carne e nem derivados de porco) , couve, bolinho de abobrinha e batata rústica.",
+                         "price":  58.90,
+                         "image":  "../fotos/cardapio/2cf1e9f1-8198-4d8d-a801-a6e8124498f9.webp"
+                     },
+                     {
+                         "id":  "08267900-f9fd-4eb3-9b4a-77a82e7ade6a",
+                         "category":  "Pratos Individuais",
+                         "name":  "Kaol",
+                         "description":  "Linguiça artesanal frita, ovo caipira, couve refogada, torresminho, tutu de feijão e arroz.",
+                         "price":  58.90,
+                         "image":  "../fotos/cardapio/08267900-f9fd-4eb3-9b4a-77a82e7ade6a.webp"
+                     },
+                     {
+                         "id":  "e1dbf4b4-221e-4980-9c03-e8c116426fe3",
+                         "category":  "Pratos Individuais",
+                         "name":  "Macarronada",
+                         "description":  "Macarrão preparado ao molho sugo.",
+                         "price":  48.00,
+                         "image":  "../fotos/cardapio/e1dbf4b4-221e-4980-9c03-e8c116426fe3.webp"
+                     },
+                     {
+                         "id":  "fc60ace1-4892-4856-bdc2-f31b6b497061",
+                         "category":  "Drinks",
+                         "name":  "Caipirinhas",
+                         "description":  "Vodka Smirnoff ou Nossa Cachaça da Casa Bertolotti envelhecida no Carvalho.\nSabores: Limão, Limão caipira, Maracujá, Morango .",
+                         "price":  40.00,
+                         "image":  "../fotos/cardapio/fc60ace1-4892-4856-bdc2-f31b6b497061.webp"
+                     },
+                     {
+                         "id":  "07f993e5-6f6d-45d6-b9a4-353b586d840b",
+                         "category":  "Drinks",
+                         "name":  "Gin \u0026 Tônica",
+                         "description":  "Gin combinado com água tônica, servido com gelo e frutas frescas, trazendo uma combinação leve, aromática, refrescante e equilibrada.",
+                         "price":  40.00,
+                         "image":  "../fotos/cardapio/07f993e5-6f6d-45d6-b9a4-353b586d840b.webp"
+                     },
+                     {
+                         "id":  "522e3677-30b4-4921-8269-5beb225ad1c4",
+                         "category":  "Refrigerantes",
+                         "name":  "Fanta Laranja Lata",
+                         "description":  "",
+                         "price":  12.00,
+                         "image":  "../fotos/cardapio/522e3677-30b4-4921-8269-5beb225ad1c4.webp"
+                     },
+                     {
+                         "id":  "070a0603-149b-4f5a-ac5f-cc0569f7b29d",
+                         "category":  "Refrigerantes",
+                         "name":  "Coca-Cola Lata",
+                         "description":  "",
+                         "price":  12.00,
+                         "image":  "../fotos/cardapio/070a0603-149b-4f5a-ac5f-cc0569f7b29d.webp"
+                     },
+                     {
+                         "id":  "76a7ab0b-9c36-4bf5-885c-28c49f65cc26",
+                         "category":  "Refrigerantes",
+                         "name":  "Coca-Cola Zero",
+                         "description":  "",
+                         "price":  12.00,
+                         "image":  "../fotos/cardapio/76a7ab0b-9c36-4bf5-885c-28c49f65cc26.webp"
+                     },
+                     {
+                         "id":  "6d44077d-7f59-4840-9b23-0e7de41cc596",
+                         "category":  "Refrigerantes",
+                         "name":  "Coca-Cola KS",
+                         "description":  "",
+                         "price":  8.50,
+                         "image":  "../fotos/cardapio/6d44077d-7f59-4840-9b23-0e7de41cc596.webp"
+                     },
+                     {
+                         "id":  "a9bf64a3-9a50-4d79-b129-6d6c0d8fe5b7",
+                         "category":  "Refrigerantes",
+                         "name":  "Guaraná",
+                         "description":  "",
+                         "price":  12.00,
+                         "image":  "../fotos/cardapio/a9bf64a3-9a50-4d79-b129-6d6c0d8fe5b7.webp"
+                     },
+                     {
+                         "id":  "56b90d7a-2fc7-4920-91a7-b955edaf231d",
+                         "category":  "Refrigerantes",
+                         "name":  "Guaraná Zero",
+                         "description":  "",
+                         "price":  12.00,
+                         "image":  "../fotos/cardapio/56b90d7a-2fc7-4920-91a7-b955edaf231d.webp"
+                     },
+                     {
+                         "id":  "22c05697-269b-4ea2-9e8c-4410559c5057",
+                         "category":  "Refrigerantes",
+                         "name":  "Tônica",
+                         "description":  "",
+                         "price":  12.00,
+                         "image":  "../fotos/cardapio/22c05697-269b-4ea2-9e8c-4410559c5057.webp"
+                     },
+                     {
+                         "id":  "e0cbf651-bd76-4bb9-9ebc-384883e5106b",
+                         "category":  "Refrigerantes",
+                         "name":  "tonica zero",
+                         "description":  "",
+                         "price":  12.00,
+                         "image":  "../fotos/cardapio/e0cbf651-bd76-4bb9-9ebc-384883e5106b.webp"
+                     },
+                     {
+                         "id":  "9afb7af6-0309-4318-a1f6-3778709198cd",
+                         "category":  "Refrigerantes",
+                         "name":  "Sprite",
+                         "description":  "",
+                         "price":  12.00,
+                         "image":  "../fotos/cardapio/9afb7af6-0309-4318-a1f6-3778709198cd.webp"
+                     },
+                     {
+                         "id":  "b846015e-c93c-4a23-842c-8b3916aec541",
+                         "category":  "Refrigerantes",
+                         "name":  "Citrus",
+                         "description":  "",
+                         "price":  12.00,
+                         "image":  "../fotos/cardapio/b846015e-c93c-4a23-842c-8b3916aec541.webp"
+                     },
+                     {
+                         "id":  "f48d2f89-6f84-4a49-b1cc-6e1dcc74dfcc",
+                         "category":  "Refrigerantes",
+                         "name":  "H2O",
+                         "description":  "",
+                         "price":  12.00,
+                         "image":  "../fotos/cardapio/f48d2f89-6f84-4a49-b1cc-6e1dcc74dfcc.webp"
+                     },
+                     {
+                         "id":  "fd750534-8784-420a-a702-43c08ff52f0b",
+                         "category":  "Refrigerantes",
+                         "name":  "Limoneto",
+                         "description":  "",
+                         "price":  12.00,
+                         "image":  "../fotos/cardapio/fd750534-8784-420a-a702-43c08ff52f0b.webp"
+                     },
+                     {
+                         "id":  "db98c5cc-eb92-4abd-87eb-3c17376a2c7f",
+                         "category":  "Refrigerantes",
+                         "name":  "Água Sem Gás",
+                         "description":  "",
+                         "price":  8.00,
+                         "image":  "../fotos/cardapio/db98c5cc-eb92-4abd-87eb-3c17376a2c7f.webp"
+                     },
+                     {
+                         "id":  "2d47fdd8-8f01-47d6-a326-f10ddc20f305",
+                         "category":  "Refrigerantes",
+                         "name":  "Água Com Gás",
+                         "description":  "",
+                         "price":  9.00,
+                         "image":  "../fotos/cardapio/2d47fdd8-8f01-47d6-a326-f10ddc20f305.webp"
+                     },
+                     {
+                         "id":  "98a902a4-a6bc-43a3-a4c2-854ce61a979b",
+                         "category":  "Cervejas",
+                         "name":  "Heineken 600ML",
+                         "description":  "",
+                         "price":  19.50,
+                         "image":  "../fotos/cardapio/98a902a4-a6bc-43a3-a4c2-854ce61a979b.webp"
+                     },
+                     {
+                         "id":  "e90eef8e-e2f2-4627-a9e3-396edb022eb0",
+                         "category":  "Cervejas",
+                         "name":  "Heineken Zero",
+                         "description":  "",
+                         "price":  15.00,
+                         "image":  "../fotos/cardapio/e90eef8e-e2f2-4627-a9e3-396edb022eb0.webp"
+                     },
+                     {
+                         "id":  "6cb0f442-ad1a-4430-9b6f-16ee1c7293f2",
+                         "category":  "Cervejas",
+                         "name":  "Original",
+                         "description":  "",
+                         "price":  19.00,
+                         "image":  "../fotos/cardapio/6cb0f442-ad1a-4430-9b6f-16ee1c7293f2.webp"
+                     },
+                     {
+                         "id":  "0cfc61d4-5029-4e33-8327-ba3488f67f09",
+                         "category":  "Cervejas",
+                         "name":  "Seu Jair",
+                         "description":  "",
+                         "price":  28.50,
+                         "image":  "../fotos/cardapio/0cfc61d4-5029-4e33-8327-ba3488f67f09.webp"
+                     },
+                     {
+                         "id":  "e963fc95-7fef-41e6-8d67-1b5ddb8b9e15",
+                         "category":  "Cervejas",
+                         "name":  "Cerveja de Trigo Tiozinho Bertolotti",
+                         "description":  "",
+                         "price":  29.00,
+                         "image":  "../fotos/cardapio/e963fc95-7fef-41e6-8d67-1b5ddb8b9e15.webp"
+                     },
+                     {
+                         "id":  "4d26bef7-2ab1-4a20-b196-6c659f46631f",
+                         "category":  "Cervejas",
+                         "name":  "Cerveja Bertolotti Aparecida",
+                         "description":  "",
+                         "price":  49.90,
+                         "image":  "../fotos/cardapio/4d26bef7-2ab1-4a20-b196-6c659f46631f.webp"
+                     },
+                     {
+                         "id":  "7c700e9c-83df-4d32-8637-1b790e819a6b",
+                         "category":  "Cervejas",
+                         "name":  "Malzebier Lata",
+                         "description":  "",
+                         "price":  15.00,
+                         "image":  null
+                     },
+                     {
+                         "id":  "7c99acd6-68b4-41a3-a950-a036473ef9c8",
+                         "category":  "Sucos",
+                         "name":  "SUCO DE UVA - JARRA 1 LITRO",
+                         "description":  "Jarra de Suco de Uva Orgânica",
+                         "price":  45.00,
+                         "image":  "../fotos/cardapio/7c99acd6-68b4-41a3-a950-a036473ef9c8.webp"
+                     },
+                     {
+                         "id":  "b5be2170-7a83-4162-9181-259a4ed5c8ab",
+                         "category":  "Sucos",
+                         "name":  "SUCO DE LARANJA - JARRA 1 LITRO",
+                         "description":  "",
+                         "price":  40.00,
+                         "image":  "../fotos/cardapio/b5be2170-7a83-4162-9181-259a4ed5c8ab.webp"
+                     },
+                     {
+                         "id":  "c9a4c0b2-ba3f-455c-8e64-7157b8d70be6",
+                         "category":  "Sucos",
+                         "name":  "SUCO DE LIMÃO - JARRA 1 LITRO",
+                         "description":  "",
+                         "price":  40.00,
+                         "image":  "../fotos/cardapio/c9a4c0b2-ba3f-455c-8e64-7157b8d70be6.webp"
+                     },
+                     {
+                         "id":  "35070946-49dd-4ee8-8719-f66e51297bf0",
+                         "category":  "Sucos",
+                         "name":  "SUCO DE LARANJA COM MORANGO - JARRA 1 LITRO",
+                         "description":  "",
+                         "price":  45.00,
+                         "image":  null
+                     },
+                     {
+                         "id":  "8c1ab111-7a4f-4544-aa38-a0587ae22ea1",
+                         "category":  "Sucos",
+                         "name":  "COPO SUCO DE UVA",
+                         "description":  "",
+                         "price":  15.00,
+                         "image":  "../fotos/cardapio/8c1ab111-7a4f-4544-aa38-a0587ae22ea1.webp"
+                     },
+                     {
+                         "id":  "44d87ab1-adc7-4654-b0b4-e92761d63c39",
+                         "category":  "Sucos",
+                         "name":  "COPO DE SUCO DE LARANJA",
+                         "description":  "",
+                         "price":  13.50,
+                         "image":  "../fotos/cardapio/44d87ab1-adc7-4654-b0b4-e92761d63c39.webp"
+                     },
+                     {
+                         "id":  "2b6aea2a-1921-466c-a019-1b3100358fd2",
+                         "category":  "Sucos",
+                         "name":  "COPO DE SUCO DE LIMÃO",
+                         "description":  "",
+                         "price":  13.50,
+                         "image":  "../fotos/cardapio/2b6aea2a-1921-466c-a019-1b3100358fd2.webp"
+                     },
+                     {
+                         "id":  "39017912-c62a-4478-8122-2c65497c952a",
+                         "category":  "Sobremesas",
+                         "name":  "GELATO DE LIMÃO",
+                         "description":  "",
+                         "price":  38.50,
+                         "image":  null
+                     },
+                     {
+                         "id":  "fe40cafc-7850-4bcf-ab6f-44fac6658d6a",
+                         "category":  "Sobremesas",
+                         "name":  "trufa de pimenta bertolotti",
+                         "description":  "",
+                         "price":  6.00,
+                         "image":  "../fotos/cardapio/fe40cafc-7850-4bcf-ab6f-44fac6658d6a.webp"
+                     },
+                     {
+                         "id":  "a70e88e3-bd0f-4f02-8fda-b95ab82d4043",
+                         "category":  "Sobremesas",
+                         "name":  "TRUFA DE CACHAÇA BERTOLOTTI",
+                         "description":  "LANÇAMENTO: Trufas de chocolate artesanal com Cachaça da Casa Bertolotti preparadas com uma formulação extremamente balanceada e com uma cremosidade perfeita.",
+                         "price":  6.00,
+                         "image":  "../fotos/cardapio/a70e88e3-bd0f-4f02-8fda-b95ab82d4043.webp"
+                     },
+                     {
+                         "id":  "09b5a4e3-9806-46f5-832b-45938756d128",
+                         "category":  "Sobremesas",
+                         "name":  "PUDIM",
+                         "description":  "O famoso e premiado pudim eleito o melhor do mundo pelos Chef\u0027s franceses é destaque em festivais internacionais. (Itália e França)",
+                         "price":  25.00,
+                         "image":  "../fotos/cardapio/09b5a4e3-9806-46f5-832b-45938756d128.webp"
+                     },
+                     {
+                         "id":  "7a419861-c267-4366-ad19-fe0c8e443f3b",
+                         "category":  "Sobremesas",
+                         "name":  "PUDIM INTEIRO (SERVIDO NA MESA)",
+                         "description":  "",
+                         "price":  158.00,
+                         "image":  "../fotos/cardapio/7a419861-c267-4366-ad19-fe0c8e443f3b.webp"
+                     },
+                     {
+                         "id":  "76d5174a-1c77-4713-b2f5-4f0999391bd7",
+                         "category":  "Sobremesas",
+                         "name":  "GELATO DE QUEIJO",
+                         "description":  "",
+                         "price":  38.50,
+                         "image":  "../fotos/cardapio/76d5174a-1c77-4713-b2f5-4f0999391bd7.webp"
+                     },
+                     {
+                         "id":  "083e829e-d8f7-4eba-885b-c835ca601c3f",
+                         "category":  "Sobremesas",
+                         "name":  "GELATO DE MARACUJÁ",
+                         "description":  "",
+                         "price":  38.50,
+                         "image":  "../fotos/cardapio/083e829e-d8f7-4eba-885b-c835ca601c3f.webp"
+                     },
+                     {
+                         "id":  "ba3c0ef4-0203-4b34-a460-446fb2479cef",
+                         "category":  "Sobremesas",
+                         "name":  "GELATO DE MORANGO",
+                         "description":  "",
+                         "price":  38.50,
+                         "image":  "../fotos/cardapio/ba3c0ef4-0203-4b34-a460-446fb2479cef.webp"
+                     },
+                     {
+                         "id":  "759a3c54-4e4c-49d7-847f-6f4ff4f4564a",
+                         "category":  "Sobremesas",
+                         "name":  "GELATO DE DOCE DE LEITE",
+                         "description":  "",
+                         "price":  38.50,
+                         "image":  "../fotos/cardapio/759a3c54-4e4c-49d7-847f-6f4ff4f4564a.webp"
+                     },
+                     {
+                         "id":  "a0fea0a6-7b8c-4ead-b318-3b055184d2fa",
+                         "category":  "Sobremesas",
+                         "name":  "GELATO DE CHOCOLATE",
+                         "description":  "",
+                         "price":  38.50,
+                         "image":  "../fotos/cardapio/a0fea0a6-7b8c-4ead-b318-3b055184d2fa.webp"
+                     },
+                     {
+                         "id":  "b3f0c720-bf12-405a-a420-047e35046043",
+                         "category":  "Sobremesas",
+                         "name":  "GELATO DE PUDIM",
+                         "description":  "Gelato cremoso inspirado no nosso clássico pudim, com sabor delicado, textura aveludada e o toque irresistível da calda de caramelo em nossa casquinha artesanal. Uma sobremesa que transforma um clássico em uma experiência diferente.",
+                         "price":  38.50,
+                         "image":  "../fotos/cardapio/b3f0c720-bf12-405a-a420-047e35046043.webp"
+                     },
+                     {
+                         "id":  "e6be58f8-ffcb-42c9-a902-f244f8ddb7bd",
+                         "category":  "Sobremesas",
+                         "name":  "DEGUSTAÇÃO DE GELATO",
+                         "description":  "Um pouquinho de cada dos nosso deliciosos gelatos.",
+                         "price":  89.00,
+                         "image":  "../fotos/cardapio/e6be58f8-ffcb-42c9-a902-f244f8ddb7bd.webp"
+                     },
+                     {
+                         "id":  "cb39d1da-6493-4c90-87eb-76627f25610f",
+                         "category":  "Sobremesas",
+                         "name":  "ENTREMET",
+                         "description":  "Sobremesa delicada e sofisticada, com camadas de diferentes texturas e sabores que se complementam em uma combinação equilibrada e irresistível.",
+                         "price":  38.00,
+                         "image":  "../fotos/cardapio/cb39d1da-6493-4c90-87eb-76627f25610f.webp"
+                     },
+                     {
+                         "id":  "a6c27606-6f9d-4325-8641-866bad28c481",
+                         "category":  "Sobremesas",
+                         "name":  "FATIA DE BOLO DE ABACAXI",
+                         "description":  "Fatia de bolo macio e saboroso, com o toque refrescante e levemente ácido do abacaxi, equilibrando perfeitamente o doce. Uma sobremesa leve e deliciosa.",
+                         "price":  26.00,
+                         "image":  "../fotos/cardapio/a6c27606-6f9d-4325-8641-866bad28c481.webp"
+                     },
+                     {
+                         "id":  "a73cbfbd-f5e9-4c83-b475-eb805e9bf01f",
+                         "category":  "Sobremesas",
+                         "name":  "CASSATA DE CHOCOLATE",
+                         "description":  "Sobremesa cremosa e irresistível de chocolate, com textura delicada e sabor intenso. Uma opção perfeita para os apaixonados por chocolate.",
+                         "price":  38.50,
+                         "image":  "../fotos/cardapio/a73cbfbd-f5e9-4c83-b475-eb805e9bf01f.webp"
+                     },
+                     {
+                         "id":  "9dfd20d7-ec95-4797-b081-cdff8dc5a137",
+                         "category":  "Sobremesas",
+                         "name":  "CASSATA DE MORANGO",
+                         "description":  "Sobremesa cremosa e delicada, com o sabor marcante dos morangos e uma textura leve e irresistível. Perfeita para finalizar a refeição com frescor e doçura.",
+                         "price":  38.50,
+                         "image":  null
+                     }
+                 ]
+}

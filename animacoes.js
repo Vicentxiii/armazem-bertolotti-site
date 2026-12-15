@@ -7,12 +7,18 @@ if (!gsap || !ScrollTrigger) {
 
   const motion = gsap.matchMedia();
   motion.add("(prefers-reduced-motion: no-preference)", () => {
-    const intro = gsap.timeline({ defaults: { ease: "power2.out" } });
-    intro
-      .from(".hero h1", { y: 22, autoAlpha: 0, duration: 0.72 })
-      .from(".hero-actions .btn", { y: 12, autoAlpha: 0, duration: 0.42, stagger: 0.08 }, "-=0.28");
+    const introHeading = document.querySelector(".hero h1");
+    const introButtons = gsap.utils.toArray(".hero-actions .btn");
+    if (introHeading || introButtons.length) {
+      const intro = gsap.timeline({ defaults: { ease: "power2.out" } });
+      if (introHeading) intro.from(introHeading, { y: 22, autoAlpha: 0, duration: 0.72 });
+      if (introButtons.length) {
+        intro.from(introButtons, { y: 12, autoAlpha: 0, duration: 0.42, stagger: 0.08 }, introHeading ? "-=0.28" : undefined);
+      }
+    }
 
-    gsap.utils.toArray("[data-reveal]").forEach((element) => {
+    const revealElements = gsap.utils.toArray("[data-reveal]");
+    revealElements.forEach((element) => {
       gsap.from(element, {
         y: 18,
         autoAlpha: 0,
@@ -22,23 +28,26 @@ if (!gsap || !ScrollTrigger) {
       });
     });
 
-    ScrollTrigger.batch("[data-stagger-item]", {
-      start: "top 86%",
-      interval: 0.12,
-      batchMax: 3,
-      once: true,
-      onEnter: (elements) => gsap.from(elements, {
-        y: 18,
-        autoAlpha: 0,
-        duration: 0.62,
-        stagger: 0.09,
-        ease: "power2.out",
-        overwrite: "auto"
-      })
-    });
+    const staggerElements = gsap.utils.toArray("[data-stagger-item]");
+    if (staggerElements.length) {
+      ScrollTrigger.batch(staggerElements, {
+        start: "top 86%",
+        interval: 0.12,
+        batchMax: 3,
+        once: true,
+        onEnter: (elements) => gsap.from(elements, {
+          y: 18,
+          autoAlpha: 0,
+          duration: 0.62,
+          stagger: 0.09,
+          ease: "power2.out",
+          overwrite: "auto"
+        })
+      });
+    }
 
     const removeListeners = [];
-    gsap.utils.toArray(".btn, .nav-links a, .gallery-image").forEach((element) => {
+    gsap.utils.toArray(".btn, .nav-links a, .gallery-image, .button, .text-link").forEach((element) => {
       const onEnter = () => gsap.to(element, { y: -2, duration: 0.18, ease: "power2.out", overwrite: "auto" });
       const onLeave = () => gsap.to(element, { y: 0, duration: 0.2, ease: "power2.out", overwrite: "auto" });
 
