@@ -313,23 +313,21 @@ function closeMenu(){menuButton.setAttribute('aria-expanded','false');menuButton
 menuButton.addEventListener('click',()=>{const open=menuButton.getAttribute('aria-expanded')!=='true';menuButton.setAttribute('aria-expanded',String(open));menuButton.setAttribute('aria-label',open?'Fechar menu':'Abrir menu');menu.classList.toggle('is-open',open)});
 menu.addEventListener('click',e=>{if(e.target.closest('a'))closeMenu()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});
-const f=document.getElementById('f'),E=f.elements,msg=document.getElementById('msg'),wa=document.getElementById('wa'),on=!!CFG.url;
+const f=document.getElementById('f'),E=f.elements,msg=document.getElementById('msg'),wa=document.getElementById('wa');
 const link=t=>`https://wa.me/${CFG.whats}?text=${encodeURIComponent(t)}`;
 wa.href=link('Olá! Vim pelo site do Armazém Bertolotti.');
-modo.textContent=on?'A reserva fica pendente até o Armazém confirmar.':'Envie o pedido pelo WhatsApp. A mesa só está garantida após a resposta do Armazém.';
+modo.textContent='Envie o pedido pelo WhatsApp. A mesa só está garantida após a resposta do Armazém.';
 E.data.min=new Date().toLocaleDateString('sv');
-async function rpc(n,b){const r=await fetch(`${CFG.url}/rest/v1/rpc/${n}`,{method:'POST',headers:{apikey:CFG.key,Authorization:'Bearer '+CFG.key,'Content-Type':'application/json'},body:JSON.stringify(b)});const j=await r.json();if(!r.ok)throw Error(j.message);return j}
-async function horarios(){const v=E.data.value;if(!v)return;const d=new Date(v+'T12:00').getDay();let l=[];E.hora.innerHTML='';msg.textContent='';
-try{if(on)l=(await rpc('disponibilidade',{p_data:v,p_pessoas:+E.pessoas.value})).map(x=>x.hora.slice(0,5));
-else if(d!=1)for(let m=690;m<=(d%6?900:960);m+=30)l.push(`${m/60|0}:${m%60?'30':'00'}`)}catch{msg.textContent='Não foi possível consultar os horários. Fale conosco pelo WhatsApp.'}
+function horarios(){const v=E.data.value;if(!v)return;const d=new Date(v+'T12:00').getDay();let l=[];E.hora.innerHTML='';msg.replaceChildren();
+if(d!==1)for(let m=690;m<=(d%6?900:960);m+=30)l.push(`${m/60|0}:${m%60?'30':'00'}`);
 E.hora.add(new Option(l.length?'Escolha':'Sem horários nesta data',''));l.forEach(h=>E.hora.add(new Option(h)))}
 E.data.onchange=E.pessoas.onchange=horarios;
-f.onsubmit=async e=>{e.preventDefault();const d=Object.fromEntries(new FormData(f)),b=f.querySelector('button');
-const resumo=`${d.pessoas} pessoa(s), ${d.data.split('-').reverse().join('/')} às ${d.hora}, em nome de ${d.nome}. Tel: ${d.telefone}. ${d.obs}`;
-if(!on){open(link('Olá! Gostaria de solicitar uma reserva: '+resumo));msg.textContent='Toque em enviar no WhatsApp para concluir o pedido.';return}
-b.disabled=true;try{const c=await rpc('reservar',Object.fromEntries(Object.entries(d).map(([k,v])=>['p_'+k,v])));
-f.innerHTML='<div class="full"><h3>Pedido recebido</h3><p></p><p><b>Aguardando confirmação.</b></p><a class="btn" target="_blank">Enviar resumo no WhatsApp</a></div>';
-f.querySelector('p').textContent=`Código ${c}: ${resumo}`;f.querySelector('a').href=link(`Reserva ${c}: ${resumo}`)}catch(x){msg.textContent=x.message;b.disabled=false}};
+f.onsubmit=e=>{e.preventDefault();const d=Object.fromEntries(new FormData(f));
+const resumo=`${d.pessoas} pessoa(s), ${d.data.split('-').reverse().join('/')} às ${d.hora}.\nNome: ${d.nome}\nTelefone: ${d.telefone}${d.email?`\nE-mail: ${d.email}`:''}${d.obs?`\nObservações: ${d.obs}`:''}`;
+const url=link('Olá! Gostaria de solicitar uma reserva:\n'+resumo);
+window.open(url,'_blank','noopener,noreferrer');
+msg.replaceChildren(document.createTextNode('Se o WhatsApp não abrir, '));
+const fallback=document.createElement('a');fallback.href=url;fallback.target='_blank';fallback.rel='noopener noreferrer';fallback.className='btn';fallback.textContent='toque aqui para enviar o pedido.';msg.append(fallback)};
 const shareButton=document.getElementById('share');
 shareButton.onclick=()=>navigator.share?navigator.share({title:document.title,url:location.href}):navigator.clipboard.writeText(location.href).then(()=>shareButton.textContent='Link copiado');
 const lightbox=document.getElementById('lightbox'),lightboxImage=lightbox.querySelector('img');

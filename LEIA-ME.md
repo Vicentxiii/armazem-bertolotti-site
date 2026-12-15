@@ -4,13 +4,17 @@
 As imagens usadas pelo site já ficam em `fotos/` com os nomes referenciados no HTML.
 Nesta pasta: `python -m http.server` e abra http://localhost:8000.
 
-## Banco e administrador
+## Reservas pelo WhatsApp
+O formulário abre uma conversa com o Armazém e preenche a mensagem com os dados do pedido. A reserva não é gravada no banco; a mesa só fica garantida após a confirmação da equipe. Supabase não é necessário para esse fluxo. Os horários exibidos seguem a programação local e não consultam lotação ou bloqueios.
+
+## Supabase e painel de administração (opcional)
 1. Crie um projeto em supabase.com e execute `banco.sql` no SQL Editor.
 2. Em Authentication, crie o usuário do proprietário e desative o cadastro público.
 3. No SQL Editor: `insert into admins select id from auth.users where email='EMAIL';`
 4. Preencha `url` e `key` (anon) no `config.js`.
+O banco e o painel são independentes do formulário: pedidos enviados pelo WhatsApp não aparecem automaticamente no painel.
 
-## Operação
+## Operação do painel
 Painel em `/admin.html`. Horários, capacidade, limite de pessoas e antecedência são editados nas tabelas `horarios` e `config` (Table Editor).
 
 ## Publicar
