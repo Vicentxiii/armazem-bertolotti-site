@@ -1,0 +1,10 @@
+Imagens locais usadas pelo site:
+logo.webp
+hero.webp
+historia.webp
+torresmo.webp
+pudim.jpg
+buffet.webp
+ambiente1.jpg
+ambiente2.webp
+ambiente3.webp

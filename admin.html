@@ -1,0 +1,21 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Painel | Armazém Bertolotti</title>
+<style>body{font:16px system-ui;background:#f8f6ef;color:#252923;margin:auto;max-width:900px;padding:1rem}input,select,button{font:inherit;padding:.6rem;margin:.2rem}button{background:#173d2b;color:#fff;border:0;cursor:pointer}article{background:#e9e0d0;padding:1rem;margin:.6rem 0}</style></head><body>
+<h1>Reservas</h1>
+<form id="login"><input id="em" type="email" placeholder="E-mail" required><input id="pw" type="password" placeholder="Senha" required><button>Entrar</button></form>
+<div id="app" hidden><input type="date" id="dia"><select id="st"><option value="">Todos os status</option><option>pendente</option><option>confirmada</option><option>recusada</option><option>cancelada</option></select><input id="q" placeholder="Nome ou telefone">
+<p><b id="tot"></b></p><div id="lista"></div>
+<h2>Bloquear data</h2><input type="date" id="bd"><button id="bloq">Bloquear</button></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script><script src="config.js"></script>
+<script>
+if(!CFG.url)document.body.append('Configure o config.js para usar o painel.');
+const db=CFG.url&&supabase.createClient(CFG.url,CFG.key);let R=[];
+login.onsubmit=async e=>{e.preventDefault();const{error}=await db.auth.signInWithPassword({email:em.value,password:pw.value});if(error)return alert('E-mail ou senha incorretos.');login.hidden=true;app.hidden=false;carregar()};
+async function carregar(){const{data,error}=await db.from('reservas').select().order('data',{ascending:false}).order('hora').limit(1000);if(error)return alert(error.message);R=data;ver()}
+function ver(){const l=R.filter(r=>(!dia.value||r.data===dia.value)&&(!st.value||r.status===st.value)&&(r.nome+r.telefone).toLowerCase().includes(q.value.toLowerCase()));
+tot.textContent=`${l.length} reservas, ${l.filter(r=>['pendente','confirmada'].includes(r.status)).reduce((s,r)=>s+r.pessoas,0)} pessoas previstas`;
+lista.replaceChildren(...l.map(r=>{const a=document.createElement('article');a.append(`${r.data.split('-').reverse().join('/')} ${r.hora.slice(0,5)} | ${r.nome} | ${r.pessoas} pessoas | ${r.telefone} | ${r.status} | ${r.obs||''}`,document.createElement('br'));
+for(const[t,s]of[['Confirmar','confirmada'],['Recusar','recusada'],['Cancelar','cancelada']]){const b=document.createElement('button');b.textContent=t;b.onclick=async()=>{const{error}=await db.from('reservas').update({status:s}).eq('id',r.id);error?alert(error.message):carregar()};a.append(b)}
+const w=document.createElement('a');w.textContent='Avisar no WhatsApp';w.target='_blank';w.href=`https://wa.me/55${r.telefone.replace(/^55(?=\d{10})/,'')}?text=${encodeURIComponent(`Olá, ${r.nome}! Sua reserva ${r.codigo} está ${r.status}.`)}`;a.append(w);return a}))}
+dia.onchange=st.onchange=q.oninput=ver;
+bloq.onclick=async()=>{if(!bd.value)return;const{error}=await db.from('bloqueios').insert({data:bd.value});alert(error?error.message:'Data bloqueada.')};
+</script></body></html>

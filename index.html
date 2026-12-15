@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Armazém Bertolotti | Restaurante mineiro em Extrema, MG</title>
+<meta name="description" content="Comida mineira de família no Bairro do Rodeio, em Extrema. Torresmo premiado, pudim da casa e reservas online.">
+<meta property="og:title" content="Armazém Bertolotti"><meta property="og:description" content="Sabores que contam histórias."><meta property="og:image" content="fotos/hero.webp">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Armazém Bertolotti","servesCuisine":"Mineira","telephone":"+55-35-3435-4813","email":"contato@armazembertolotti.com.br","address":{"@type":"PostalAddress","streetAddress":"Estrada Municipal Vereador Tica Bertolotti, 1811, Rodeio","addressLocality":"Extrema","addressRegion":"MG","postalCode":"37640-000","addressCountry":"BR"},"openingHours":["Tu-Fr 11:30-16:00","Sa-Su 11:30-17:00"]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500&family=Figtree:wght@400;600&family=Caveat&display=swap" rel="stylesheet">
+<style>
+:root {
+  color-scheme: light;
+  --forest: #173d2b;
+  --forest-hover: #24543a;
+  --olive: #566b43;
+  --paper: #f8f6ef;
+  --sand: #e9e0d0;
+  --earth: #70513a;
+  --ink: #252923;
+  --focus: #684321;
+  --focus-dark: #f1d49b;
+  --line: rgb(112 81 58 / 24%);
+  --page-width: 76rem;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 6rem; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 16px/1.65 Figtree, sans-serif;
+}
+img { display: block; max-width: 100%; }
+a { color: inherit; }
+button, input, select, textarea { font: inherit; }
+h1, h2, h3 { margin: 0; font-family: Fraunces, Georgia, serif; font-weight: 300; line-height: 1.05; }
+h2 { margin-bottom: 1.4rem; font-size: clamp(2.4rem, 5.5vw, 4.5rem); letter-spacing: -.025em; }
+h3 { font-size: clamp(1.8rem, 3.5vw, 2.6rem); }
+p { margin: 0; }
+p + p { margin-top: 1.25rem; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+.food :focus-visible, .site-footer :focus-visible, .hero :focus-visible { outline-color: var(--focus-dark); }
+.site-nav {
+  position: sticky;
+  z-index: 20;
+  top: 0;
+  display: flex;
+  min-height: 82px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  padding: .65rem clamp(1.25rem, 5vw, 5rem);
+  border-bottom: 1px solid var(--line);
+  background: var(--paper);
+}
+.brand { flex: 0 1 220px; }
+.brand img { width: min(100%, 220px); height: auto; }
+.nav-links { display: flex; align-items: center; gap: clamp(.8rem, 2.2vw, 2rem); }
+.nav-links a:not(.btn) {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  text-decoration-color: transparent;
+  text-underline-offset: .35em;
+  transition: color .18s ease, text-decoration-color .18s ease;
+}
+.nav-links a:not(.btn):hover { color: var(--earth); text-decoration: underline; text-decoration-color: currentColor; }
+.nav-toggle {
+  display: none;
+  width: 48px;
+  height: 48px;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 6px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--forest);
+  cursor: pointer;
+}
+.nav-toggle span { width: 18px; height: 2px; background: currentColor; transition: transform .18s ease; }
+.nav-toggle[aria-expanded="true"] span:first-child { transform: translateY(4px) rotate(45deg); }
+.nav-toggle[aria-expanded="true"] span:last-child { transform: translateY(-4px) rotate(-45deg); }
+.btn {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  padding: .75rem 1.4rem;
+  border: 1px solid var(--forest);
+  border-radius: 999px;
+  background: var(--forest);
+  color: var(--paper);
+  font: 600 1rem/1.2 Figtree, sans-serif;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color .18s ease, border-color .18s ease, color .18s ease, box-shadow .18s ease;
+}
+.btn:hover { border-color: var(--forest-hover); background: var(--forest-hover); box-shadow: 0 6px 16px rgb(23 61 43 / 14%); }
+.btn:active { transform: translateY(1px) scale(.985); box-shadow: none; }
+.btn:disabled { transform: none; box-shadow: none; cursor: not-allowed; opacity: .58; }
+.btn.light { border-color: var(--paper); background: var(--paper); color: var(--forest); }
+.btn.light:hover { border-color: #fff; background: #fff; }
+.btn.ghost { border-color: currentColor; background: transparent; color: inherit; }
+.btn.ghost:hover { background: rgb(255 255 255 / 12%); box-shadow: none; }
+.hero {
+  position: relative;
+  display: grid;
+  min-height: clamp(35rem, calc(100svh - 82px), 48rem);
+  align-items: end;
+  overflow: hidden;
+  background: var(--forest);
+  color: var(--paper);
+  isolation: isolate;
+}
+.hero::after {
+  position: absolute;
+  z-index: -1;
+  background: linear-gradient(90deg, rgb(9 26 17 / 73%), rgb(9 26 17 / 35%) 58%, rgb(9 26 17 / 8%)),
+    linear-gradient(0deg, rgb(9 26 17 / 34%), transparent 55%);
+  content: "";
+  inset: 0;
+}
+.hero-image { position: absolute; z-index: -2; width: 100%; height: 100%; inset: 0; object-fit: cover; object-position: center 56%; }
+.hero-content { width: min(var(--page-width), 100%); margin-inline: auto; padding: clamp(4rem, 9vh, 7rem) clamp(1.25rem, 5vw, 5rem); }
+.hero h1 { max-width: 9ch; margin-bottom: clamp(1.5rem, 4vw, 2.6rem); font-size: clamp(3.4rem, 9vw, 7.5rem); letter-spacing: -.035em; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+section { scroll-margin-top: 6rem; padding: clamp(4.5rem, 9vw, 8rem) clamp(1.25rem, 5vw, 5rem); }
+.split { display: grid; width: min(100%, var(--page-width)); grid-template-columns: minmax(0, 1.08fr) minmax(0, .92fr); align-items: center; gap: clamp(2rem, 6vw, 6rem); margin-inline: auto; }
+.story-copy { max-width: 42rem; }
+.story-copy .note { margin-top: 1.5rem; color: var(--earth); font: 1.6rem/1.25 Caveat, cursive; }
+.story-image { position: relative; overflow: hidden; aspect-ratio: 4 / 5; border-radius: 1.25rem; background: var(--sand); }
+.story-image img, .dish-image img, .gallery-image img { position: absolute; width: 100%; height: 100%; object-fit: cover; inset: 0; }
+.food { background: var(--forest); color: var(--paper); }
+.food-inner { width: min(100%, var(--page-width)); margin-inline: auto; }
+.food h2 { max-width: 12ch; margin-bottom: clamp(2.5rem, 6vw, 5rem); }
+.dish { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); align-items: center; gap: clamp(2rem, 7vw, 7rem); margin-bottom: clamp(3.5rem, 7vw, 6rem); }
+.dish-image { position: relative; overflow: hidden; aspect-ratio: 4 / 3; border-radius: 1.25rem; background: var(--olive); }
+.dish-copy { max-width: 28rem; }
+.dish-copy h3 { margin-bottom: .8rem; }
+.dish-copy p { color: #e4e6dc; }
+.dish--reverse .dish-image { order: 2; }
+.food-menu-link { margin-top: .25rem; }
+.gallery-section h2 { width: min(100%, var(--page-width)); margin-inline: auto; }
+.gal { display: grid; width: min(100%, var(--page-width)); grid-template-columns: minmax(0, 1.2fr) minmax(0, .85fr) minmax(0, 1fr); align-items: start; gap: clamp(.75rem, 2vw, 1.5rem); margin-inline: auto; }
+.gallery-image { position: relative; display: block; min-width: 0; overflow: hidden; padding: 0; border: 0; border-radius: 1.1rem; background: var(--sand); cursor: zoom-in; }
+.gallery-image:first-child { aspect-ratio: 4 / 5; }
+.gallery-image:nth-child(2) { aspect-ratio: 3 / 4; margin-top: 3rem; }
+.gallery-image:nth-child(3) { aspect-ratio: 4 / 5; margin-top: 1rem; }
+.reservation-section { background: var(--sand); }
+.reservation-layout { display: grid; width: min(100%, var(--page-width)); grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); align-items: start; gap: clamp(2rem, 7vw, 6rem); margin-inline: auto; }
+.reservation-copy { max-width: 32rem; }
+.reservation-copy p { margin-top: 1rem; }
+form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.1rem; max-width: 48rem; padding: clamp(1.25rem, 4vw, 2.5rem); border: 1px solid var(--line); border-radius: 1.4rem; background: var(--paper); box-shadow: 0 18px 44px rgb(37 41 35 / 10%); }
+label { display: grid; min-width: 0; align-content: start; gap: .45rem; font-weight: 600; }
+input, select, textarea { width: 100%; min-width: 0; min-height: 48px; padding: .7rem .85rem; border: 1px solid rgb(112 81 58 / 38%); border-radius: .75rem; background: #fff; color: var(--ink); }
+textarea { min-height: 8rem; resize: vertical; }
+.full { grid-column: 1 / -1; }
+#msg { min-height: 1.5em; }
+.visit-section .split { align-items: start; }
+.visit-copy p + p { margin-top: 1rem; }
+.map-frame { min-height: 360px; overflow: hidden; border-radius: 1.25rem; background: var(--sand); }
+.map-frame iframe { display: block; width: 100%; height: 100%; min-height: 360px; border: 0; }
+.site-footer { background: var(--ink); color: var(--paper); padding: 4rem clamp(1.25rem, 5vw, 5rem); }
+.footer-inner { display: flex; width: min(100%, var(--page-width)); align-items: end; justify-content: space-between; gap: 2rem; margin-inline: auto; }
+.footer-inner h2 { margin-bottom: .8rem; font-size: clamp(2rem, 4vw, 3rem); }
+.footer-inner p { line-height: 1.8; }
+.footer-inner a { display: inline-flex; min-height: 44px; align-items: center; text-underline-offset: .25em; }
+.wa { position: fixed; z-index: 30; right: max(1rem, env(safe-area-inset-right)); bottom: max(1rem, env(safe-area-inset-bottom)); box-shadow: 0 8px 24px rgb(0 0 0 / 20%); }
+.lightbox { position: relative; width: fit-content; max-width: 92vw; max-height: 90vh; overflow: visible; padding: 0; border: 0; border-radius: 1rem; background: transparent; }
+.lightbox img { max-width: 92vw; max-height: 84vh; border-radius: 1rem; object-fit: contain; }
+.lightbox::backdrop { background: rgb(12 18 14 / 82%); }
+.lightbox-close { position: absolute; z-index: 1; top: .75rem; right: .75rem; min-width: 44px; min-height: 44px; padding: .5rem .85rem; border: 1px solid rgb(255 255 255 / 55%); border-radius: 999px; background: var(--forest); color: #fff; cursor: pointer; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; clip-path: inset(50%); }
+@media (max-width: 850px) {
+  .split, .reservation-layout { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
+  .story-image { aspect-ratio: 16 / 10; }
+  .reservation-copy { max-width: 42rem; }
+  .gal { grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); }
+  .gallery-image:first-child { grid-column: 1 / -1; aspect-ratio: 16 / 9; }
+  .gallery-image:nth-child(2), .gallery-image:nth-child(3) { aspect-ratio: 4 / 5; margin-top: 0; }
+}
+@media (max-width: 680px) {
+  .site-nav { min-height: 70px; gap: 1rem; }
+  .brand { flex-basis: 185px; }
+  .brand img { width: min(100%, 185px); }
+  .nav-toggle { display: flex; flex: 0 0 48px; }
+  .nav-links { position: absolute; top: calc(100% + .5rem); right: 1rem; left: 1rem; display: none; align-items: stretch; flex-direction: column; gap: .25rem; padding: .75rem; border: 1px solid var(--line); border-radius: 1.1rem; background: var(--paper); box-shadow: 0 16px 36px rgb(37 41 35 / 16%); }
+  .nav-links.is-open { display: flex; }
+  .nav-links a:not(.btn) { min-height: 48px; padding-inline: .85rem; }
+  .nav-links .btn { width: 100%; margin-top: .25rem; }
+  .hero { min-height: clamp(34rem, calc(88svh - 70px), 46rem); }
+  .hero-image { object-position: 58% center; }
+  .hero-content { padding-block: 4rem 3rem; }
+  .hero h1 { max-width: 10ch; font-size: clamp(3.2rem, 13vw, 4.6rem); }
+  .hero-actions { align-items: stretch; flex-direction: column; width: min(100%, 22rem); }
+  .dish { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; margin-bottom: 3.25rem; }
+  .dish--reverse .dish-image { order: 0; }
+  .dish-image { aspect-ratio: 4 / 3; }
+  .gal { grid-template-columns: minmax(0, 1fr); }
+  .gallery-image:first-child, .gallery-image:nth-child(2), .gallery-image:nth-child(3) { grid-column: auto; aspect-ratio: 4 / 3; }
+  form { grid-template-columns: minmax(0, 1fr); }
+  .full { grid-column: 1; }
+  .map-frame, .map-frame iframe { min-height: 300px; }
+  .footer-inner { align-items: start; flex-direction: column; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { scroll-behavior: auto !important; animation: none !important; transition: none !important; }
+}
+</style></head><body>
+<nav class="site-nav" aria-label="Navegação principal">
+  <a class="brand" href="#inicio" aria-label="Armazém Bertolotti, início"><img src="fotos/logo.webp" alt="" width="660" height="220"></a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-links" aria-label="Abrir menu">
+    <span></span><span></span>
+  </button>
+  <div class="nav-links" id="primary-links">
+    <a href="#historia">História</a><a href="#sabores">Sabores</a><a href="#ambiente">Ambiente</a>
+    <a class="btn" href="#reservar">Reservar</a>
+  </div>
+</nav>
+<header id="inicio" class="hero">
+  <img class="hero-image" src="fotos/hero.webp" alt="Jardim e fonte no pátio do Armazém Bertolotti" width="1360" height="1020" fetchpriority="high" decoding="async">
+  <div class="hero-content">
+    <h1>Sabores que contam histórias.</h1>
+    <div class="hero-actions"><a class="btn light" href="#reservar">Reservar uma mesa</a><a class="btn ghost" href="#historia">Explore o Armazém</a></div>
+  </div>
+</header>
+<main>
+<section id="historia" class="story-section">
+  <div class="split">
+    <div class="story-copy" data-reveal>
+      <h2>Da venda da família à mesa mineira</h2>
+      <p>A família Bertolotti veio da Itália e, em Extrema, abriu uma venda que atendia moradores, colonos e viajantes. A casa atravessou gerações e hoje serve comida mineira com receitas de família.</p>
+      <p>O torresmo foi eleito o melhor de Minas Gerais. O pudim da casa foi premiado na França, em 2014, entre os 20 melhores do mundo. O Armazém também foi indicado pelo Guia 4 Rodas entre os “Melhores do Brasil”.</p>
+      <p class="note">Cada prato é um pedacinho da nossa história.</p>
+    </div>
+    <figure class="story-image" data-reveal><img loading="lazy" decoding="async" src="fotos/historia.webp" alt="Placa do Armazém Bertolotti junto ao pátio da fonte"></figure>
+  </div>
+</section>
+<section id="sabores" class="food">
+  <div class="food-inner">
+    <h2 data-reveal>Da cozinha para a mesa</h2>
+    <article class="dish" data-stagger-item>
+      <figure class="dish-image"><img loading="lazy" decoding="async" src="fotos/torresmo.webp" alt="Torresmo pururuca servido com acompanhamento"></figure>
+      <div class="dish-copy"><h3>Torresmo</h3><p>O mais famoso da casa, eleito o melhor de Minas.</p></div>
+    </article>
+    <article class="dish dish--reverse" data-stagger-item>
+      <figure class="dish-image"><img loading="lazy" decoding="async" src="fotos/pudim.jpg" alt="Fatia de pudim caseiro servida à mesa"></figure>
+      <div class="dish-copy"><h3>Pudim caseiro</h3><p>Receita tradicional, reconhecida na França.</p></div>
+    </article>
+    <article class="dish" data-stagger-item>
+      <figure class="dish-image"><img loading="lazy" decoding="async" src="fotos/buffet.webp" alt="Seleção de pratos mineiros servidos à mesa"></figure>
+      <div class="dish-copy"><h3>Buffet mineiro</h3><p>Pratos típicos, além de porções.</p></div>
+    </article>
+    <a class="btn light food-menu-link" href="https://armazembertolottidigital.lovable.app/" target="_blank" rel="noopener">Ver cardápio completo</a>
+  </div>
+</section>
+<section id="ambiente" class="gallery-section">
+  <h2 data-reveal>Rústico, rural e sossegado</h2>
+  <div class="gal">
+    <button class="gallery-image" type="button" aria-label="Ampliar foto do salão ao ar livre"><img loading="lazy" decoding="async" src="fotos/ambiente1.jpg" alt="Mesas do Armazém sob as árvores"></button>
+    <button class="gallery-image" type="button" aria-label="Ampliar foto do jardim"><img loading="lazy" decoding="async" src="fotos/ambiente2.webp" alt="Jardim florido no pátio"></button>
+    <button class="gallery-image" type="button" aria-label="Ampliar foto do caminho até o restaurante"><img loading="lazy" decoding="async" src="fotos/ambiente3.webp" alt="Caminho entre os canteiros até o Armazém"></button>
+  </div>
+</section>
+<section id="reservar" class="reservation-section">
+  <div class="reservation-layout">
+    <div class="reservation-copy" data-reveal><h2>Guarde sua mesa</h2><p id="modo"></p></div>
+    <form id="f">
+      <label>Data<input type="date" name="data" required></label>
+      <label>Horário<select name="hora" required><option value="">Escolha a data</option></select></label>
+      <label>Pessoas<input type="number" name="pessoas" min="1" max="30" value="2" required></label>
+      <label>Nome<input name="nome" required minlength="3" autocomplete="name"></label>
+      <label>Telefone/WhatsApp<input type="tel" name="telefone" required minlength="10" autocomplete="tel"></label>
+      <label>E-mail (opcional)<input type="email" name="email"></label>
+      <label class="full">Observações<textarea name="obs" maxlength="500"></textarea></label>
+      <button class="btn full" type="submit">Solicitar reserva</button>
+      <p class="full" id="msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+<section class="visit-section">
+  <div class="split">
+    <div class="visit-copy" data-reveal>
+      <h2>Como chegar</h2>
+      <p>Estrada Municipal Vereador Tica Bertolotti, 1811, Bairro Rodeio, Extrema/MG</p>
+      <p>Terça a sexta, 11h30 às 16h. Sábado e domingo, 11h30 às 17h.</p>
+      <p>Dinheiro, cartão e Pix.</p>
+      <p><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Armaz%C3%A9m+Bertolotti+Extrema+MG">Abrir rota</a></p>
+    </div>
+    <div class="map-frame"><iframe loading="lazy" title="Mapa do Armazém Bertolotti" src="https://www.google.com/maps?q=Armaz%C3%A9m+Bertolotti+Extrema+MG&output=embed"></iframe></div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div><h2>Armazém Bertolotti</h2><p>(35) 99802-4121 · (35) 3435-4813<br>contato@armazembertolotti.com.br<br><a href="https://www.instagram.com/armazem_bertolotti/">@armazem_bertolotti</a></p></div>
+    <button class="btn ghost" id="share" type="button">Compartilhar</button>
+  </div>
+</footer>
+<a class="btn wa" id="wa" target="_blank" rel="noopener" aria-label="Abrir conversa no WhatsApp">WhatsApp</a>
+<dialog class="lightbox" id="lightbox" aria-label="Foto ampliada">
+  <button class="lightbox-close" type="button" aria-label="Fechar foto">Fechar</button>
+  <img src="fotos/hero.webp" alt="">
+</dialog>
+<script src="config.js"></script>
+<script>
+const menuButton=document.querySelector('.nav-toggle'),menu=document.getElementById('primary-links');
+function closeMenu(){menuButton.setAttribute('aria-expanded','false');menuButton.setAttribute('aria-label','Abrir menu');menu.classList.remove('is-open')}
+menuButton.addEventListener('click',()=>{const open=menuButton.getAttribute('aria-expanded')!=='true';menuButton.setAttribute('aria-expanded',String(open));menuButton.setAttribute('aria-label',open?'Fechar menu':'Abrir menu');menu.classList.toggle('is-open',open)});
+menu.addEventListener('click',e=>{if(e.target.closest('a'))closeMenu()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});
+const f=document.getElementById('f'),E=f.elements,msg=document.getElementById('msg'),wa=document.getElementById('wa'),on=!!CFG.url;
+const link=t=>`https://wa.me/${CFG.whats}?text=${encodeURIComponent(t)}`;
+wa.href=link('Olá! Vim pelo site do Armazém Bertolotti.');
+modo.textContent=on?'A reserva fica pendente até o Armazém confirmar.':'Envie o pedido pelo WhatsApp. A mesa só está garantida após a resposta do Armazém.';
+E.data.min=new Date().toLocaleDateString('sv');
+async function rpc(n,b){const r=await fetch(`${CFG.url}/rest/v1/rpc/${n}`,{method:'POST',headers:{apikey:CFG.key,Authorization:'Bearer '+CFG.key,'Content-Type':'application/json'},body:JSON.stringify(b)});const j=await r.json();if(!r.ok)throw Error(j.message);return j}
+async function horarios(){const v=E.data.value;if(!v)return;const d=new Date(v+'T12:00').getDay();let l=[];E.hora.innerHTML='';msg.textContent='';
+try{if(on)l=(await rpc('disponibilidade',{p_data:v,p_pessoas:+E.pessoas.value})).map(x=>x.hora.slice(0,5));
+else if(d!=1)for(let m=690;m<=(d%6?900:960);m+=30)l.push(`${m/60|0}:${m%60?'30':'00'}`)}catch{msg.textContent='Não foi possível consultar os horários. Fale conosco pelo WhatsApp.'}
+E.hora.add(new Option(l.length?'Escolha':'Sem horários nesta data',''));l.forEach(h=>E.hora.add(new Option(h)))}
+E.data.onchange=E.pessoas.onchange=horarios;
+f.onsubmit=async e=>{e.preventDefault();const d=Object.fromEntries(new FormData(f)),b=f.querySelector('button');
+const resumo=`${d.pessoas} pessoa(s), ${d.data.split('-').reverse().join('/')} às ${d.hora}, em nome de ${d.nome}. Tel: ${d.telefone}. ${d.obs}`;
+if(!on){open(link('Olá! Gostaria de solicitar uma reserva: '+resumo));msg.textContent='Toque em enviar no WhatsApp para concluir o pedido.';return}
+b.disabled=true;try{const c=await rpc('reservar',Object.fromEntries(Object.entries(d).map(([k,v])=>['p_'+k,v])));
+f.innerHTML='<div class="full"><h3>Pedido recebido</h3><p></p><p><b>Aguardando confirmação.</b></p><a class="btn" target="_blank">Enviar resumo no WhatsApp</a></div>';
+f.querySelector('p').textContent=`Código ${c}: ${resumo}`;f.querySelector('a').href=link(`Reserva ${c}: ${resumo}`)}catch(x){msg.textContent=x.message;b.disabled=false}};
+const shareButton=document.getElementById('share');
+shareButton.onclick=()=>navigator.share?navigator.share({title:document.title,url:location.href}):navigator.clipboard.writeText(location.href).then(()=>shareButton.textContent='Link copiado');
+const lightbox=document.getElementById('lightbox'),lightboxImage=lightbox.querySelector('img');
+document.querySelectorAll('.gallery-image').forEach(button=>button.addEventListener('click',()=>{const image=button.querySelector('img');lightboxImage.src=image.src;lightboxImage.alt=image.alt;lightbox.showModal()}));
+lightbox.querySelector('.lightbox-close').addEventListener('click',()=>lightbox.close());
+lightbox.addEventListener('click',e=>{if(e.target===lightbox)lightbox.close()});
+lightbox.addEventListener('close',()=>{lightboxImage.src='fotos/hero.webp';lightboxImage.alt=''});
+</script><script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script type="module" src="animacoes.js?v=2"></script>
+</body></html>
