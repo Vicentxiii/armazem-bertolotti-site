@@ -130,6 +130,7 @@ p + p { margin-top: 1.25rem; }
 section { scroll-margin-top: 6rem; padding: clamp(4.5rem, 9vw, 8rem) clamp(1.25rem, 5vw, 5rem); }
 .split { display: grid; width: min(100%, var(--page-width)); grid-template-columns: minmax(0, 1.08fr) minmax(0, .92fr); align-items: center; gap: clamp(2rem, 6vw, 6rem); margin-inline: auto; }
 .story-copy { max-width: 42rem; }
+.story-copy > p { font-size: clamp(1.1rem, 1.6vw, 1.35rem); line-height: 1.65; }
 .story-narrative { width: min(100%, 68rem); margin: clamp(3rem, 6vw, 5rem) auto 0; }
 .story-narrative h3 { margin: 2.5rem 0 .75rem; color: var(--forest); font-size: clamp(1.65rem, 3vw, 2.25rem); }
 .story-narrative h3:first-child { margin-top: 0; }
@@ -169,9 +170,17 @@ textarea { min-height: 8rem; resize: vertical; }
 .map-frame iframe { display: block; width: 100%; height: 100%; min-height: 360px; border: 0; }
 .site-footer { background: var(--ink); color: var(--paper); padding: 4rem clamp(1.25rem, 5vw, 5rem); }
 .footer-inner { display: flex; width: min(100%, var(--page-width)); align-items: end; justify-content: space-between; gap: 2rem; margin-inline: auto; }
+.footer-brand { width: min(220px, 60vw); margin-bottom: 1rem; }
+.footer-brand img { width: 100%; height: auto; filter: brightness(0) invert(1); }
 .footer-inner h2 { margin-bottom: .8rem; font-size: clamp(2rem, 4vw, 3rem); }
 .footer-inner p { line-height: 1.8; }
 .footer-inner a { display: inline-flex; min-height: 44px; align-items: center; text-underline-offset: .25em; }
+.footer-credits { display: flex; width: min(100%, var(--page-width)); align-items: center; justify-content: center; flex-wrap: wrap; gap: .35rem; margin: 1.25rem auto 0; padding-top: .8rem; border-top: 1px solid rgb(248 246 239 / 12%); font-family: Georgia, "Times New Roman", serif; font-size: .78rem; letter-spacing: .02em; }
+.footer-credits a { min-height: 32px; color: #d9c7a2; text-decoration: none; transition: color .18s ease; }
+.footer-credits a:last-child { color: #aebead; }
+.footer-credits a:hover { color: #fff8e8; }
+.footer-credits a::after { content: none; }
+.footer-credits a + a::before { content: "·"; margin-right: .35rem; color: rgb(248 246 239 / 38%); }
 .wa { position: fixed; z-index: 30; right: max(1rem, env(safe-area-inset-right)); bottom: max(1rem, env(safe-area-inset-bottom)); box-shadow: 0 8px 24px rgb(0 0 0 / 20%); }
 .lightbox { position: relative; width: fit-content; max-width: 92vw; max-height: 90vh; overflow: visible; padding: 0; border: 0; border-radius: 1rem; background: transparent; }
 .lightbox img { max-width: 92vw; max-height: 84vh; border-radius: 1rem; object-fit: contain; }
@@ -209,6 +218,7 @@ textarea { min-height: 8rem; resize: vertical; }
   .full { grid-column: 1; }
   .map-frame, .map-frame iframe { min-height: 300px; }
   .footer-inner { align-items: start; flex-direction: column; }
+  .footer-credits { gap: .15rem; font-size: .72rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
@@ -325,8 +335,12 @@ textarea { min-height: 8rem; resize: vertical; }
 </main>
 <footer class="site-footer">
   <div class="footer-inner">
-    <div><h2>Armazém Bertolotti</h2><p>(35) 99802-4121 · (35) 3435-4813<br>contato@armazembertolotti.com.br<br><a href="https://www.instagram.com/armazem_bertolotti/">@armazem_bertolotti</a></p></div>
+    <div><a class="footer-brand" href="#inicio" aria-label="Armazém Bertolotti, início"><img src="fotos/logo.webp" alt="" width="660" height="220"></a><p>(35) 99802-4121 · (35) 3435-4813<br>contato@armazembertolotti.com.br<br><a href="https://www.instagram.com/armazem_bertolotti/">@armazem_bertolotti</a></p></div>
     <button class="btn ghost" id="share" type="button">Compartilhar</button>
+  </div>
+  <div class="footer-credits">
+    <a href="https://www.linkedin.com/in/vicenteczar/" target="_blank" rel="noopener">Site Created by Vicente Czar</a>
+    <a href="https://transcentacademy.com.br/transcentdigital" target="_blank" rel="noopener">an digital artisan by Transcent Digital</a>
   </div>
 </footer>
 <a class="btn wa" id="wa" target="_blank" rel="noopener" aria-label="Abrir conversa no WhatsApp">WhatsApp</a>
