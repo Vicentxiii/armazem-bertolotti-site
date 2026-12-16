@@ -109,7 +109,26 @@ p + p { margin-top: 1.25rem; }
   position: relative;
   isolation: isolate;
   overflow: hidden;
+  border-color: var(--forest);
+  background: var(--forest);
+  color: var(--paper);
   animation: menu-button-pulse 2.8s ease-in-out infinite;
+}
+.hero-menu-button:hover {
+  border-color: var(--forest-hover);
+  background: var(--forest-hover);
+}
+.hero-reserve-button {
+  border-color: rgb(255 255 255 / 82%);
+  background: rgb(255 255 255 / 4%);
+  color: #fff;
+  backdrop-filter: blur(3px);
+}
+.hero-reserve-button:hover {
+  border-color: #fff;
+  background: rgb(255 255 255 / 12%);
+  color: #fff;
+  box-shadow: none;
 }
 .hero-menu-button::before {
   position: absolute;
@@ -266,7 +285,7 @@ textarea { min-height: 8rem; resize: vertical; }
   <img class="hero-image" src="fotos/hero.webp" alt="Jardim e fonte no pátio do Armazém Bertolotti" width="1360" height="1020" fetchpriority="high" decoding="async">
   <div class="hero-content">
     <h1>Sabores que contam histórias.</h1>
-    <div class="hero-actions"><a class="btn light" href="#reservar">Reservar uma mesa</a><a class="btn ghost hero-menu-button" href="cardapio-digital/">Cardápio digital</a></div>
+    <div class="hero-actions"><a class="btn hero-reserve-button" href="#reservar">Reservar uma mesa</a><a class="btn hero-menu-button" href="cardapio-digital/">Cardápio digital</a></div>
   </div>
 </header>
 <main>
